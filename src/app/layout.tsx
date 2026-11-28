@@ -24,7 +24,11 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
   return (
     <html lang="ja">
       <body>
-        <Header title={siteConfig.title} description={siteConfig.description} />
+        <Header
+          title={siteConfig.title}
+          description={siteConfig.description}
+          navItems={siteConfig.navItems}
+        />
         <PageContainer>{children}</PageContainer>
         <Footer prefix="データ:" links={footerLinks} />
       </body>
