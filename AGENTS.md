@@ -27,7 +27,7 @@ Cursor / Codex / Claude Code など複数ツールで共通利用する。
 ## 技術スタック
 
 - Next.js（App Router、`output: 'export'` の静的エクスポート）+ TypeScript + React + Recharts、zod（JSON の検証）、CSS Modules
-- Node.js 20.9 以降（CI は 22）
+- Node.js 26 以降（CI は 26）
 - テスト: Vitest + Testing Library、ESLint、Prettier
 
 ## 構成ルール

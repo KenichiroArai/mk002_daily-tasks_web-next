@@ -21,7 +21,7 @@
 
 ## ローカルでの実行
 
-Node.js（20.9 以降）が必要です。`dev` と `build` の前に、兄弟ディレクトリの `../daily-tasks-git/docs/data` を `public/data/` にコピーします。別の場所のデータを使う場合は環境変数 `CARRYOVER_DATA_DIR` にディレクトリを指定してください。
+Node.js（26 以降）が必要です。`dev` と `build` の前に、兄弟ディレクトリの `../daily-tasks-git/docs/data` を `public/data/` にコピーします。別の場所のデータを使う場合は環境変数 `CARRYOVER_DATA_DIR` にディレクトリを指定してください。
 
 ```bash
 npm install
